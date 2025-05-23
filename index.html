@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PopX</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="app-container">
+    <div class="mobile-container">
+      <div class="content-container">
+        <!-- Page 1 - Welcome -->
+        <div class="page active" id="page1">
+          <h1 class="welcome-text">Welcome to PopX</h1>
+          <p class="description-text">
+            Lorem ipsum dolor sit amet,<br>
+            consectetur adipiscing elit.
+          </p>
+          <div class="button-container">
+            <button class="create-account-btn" onclick="goToPage(3)">Create Account</button>
+            <button class="login-btn" onclick="goToPage(2)">Already Registered? Login</button>
+          </div>
+        </div>
+
+        <!-- Page 2 - Login -->
+        <div class="page" id="page2">
+          <h1 class="form-title">Signin to your PopX account</h1>
+          <p class="form-subtitle">Lorem ipsum dolor sit amet,<br> consectetur adipiscing elit,</p>
+          
+          <form id="loginForm">
+            <div class="form-group">
+              <label for="loginEmail" style="width: 90px; height: 25px;">Email Address</label>
+              <input type="email" id="loginEmail" placeholder="Enter email address" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="loginPassword" style="width: 80px; height: 25px;">Password</label>
+              <input type="password" id="loginPassword" placeholder="Enter password" required>
+            </div>
+            
+            <button type="submit" class="submit-btn">Login</button>
+          </form>
+        </div>
+
+        <!-- Page 3 - Create Account -->
+        <div class="page" id="page3">
+          <h1 class="form-title">Create your<br>PopX account</h1>
+          
+          <form id="createAccountForm">
+            <div class="form-group">
+              <label for="fullName" style="width: 70px; height: 25px;">Full Name<span style="color: red;">*</span></label>
+              <input type="text" id="fullName" placeholder="Marry Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phoneNumber" style="width: 100px; height: 25px;">Phone number<span style="color: red;">*</span></label>
+              <input type="tel" id="phoneNumber" placeholder="Marry Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email" style="width: 100px; height: 25px;">Email address<span style="color: red;">*</span></label>
+              <input type="email" id="email" placeholder="Marry Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="password" style="width: 70px; height: 25px;">Password<span style="color: red;">*</span></label>
+              <input type="password" id="password" placeholder="Marry Doe" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="companyName" style="width: 100px; height: 25px;">Company name</label>
+              <input type="text" id="companyName" placeholder="Marry Doe">
+            </div>
+            
+            <div class="form-group">
+              <label style="color: black;">Are you an Agency?<span style="color: red;">*</span></label>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input type="radio" name="agency" value="yes">
+                </label>
+                <span>Yes</span>
+                <label class="radio-option">
+                  <input type="radio" name="agency" value="no">
+                </label>
+                  <span>No</span>
+              </div>
+            </div>
+            
+            <button type="submit" class="submit-btn">Create Account</button>
+          </form>
+        </div>
+
+        <!-- Page 4 - Account Settings -->
+        <div class="page" id="page4">
+          <h1 class="form-title">Account Settings</h1>
+          
+          <div class="profile-section">
+            <div class="avatar-container">
+              <img src="utils/user-avatar.png" alt="User Avatar" class="user-avatar">
+              <button class="edit-avatar-btn"></button>
+            </div>
+            
+            <div class="user-info">
+              <h2 class="user-name">Marry Doe</h2>
+              <p class="user-email">Marry@Gmail.Com</p>
+            </div>
+          </div>
+          
+          <div class="bio-section">
+            <p class="user-bio">
+              Lorem Ipsum Dolor Sit Amet, Consetetur Sadipscing<br>
+              Elitr, Sed Diam Nonumy Eirmod Tempor Invidunt Ut<br>
+              Labore Et Dolore Magna Aliquyam Erat, Sed Diam
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- Pagination Footer -->
+    <div class="pagination-footer">
+      <div class="footer-left">
+        <button class="home-btn" onclick="goToPage(1)"></button>
+      </div>
+      <div class="footer-center">
+        <div class="page-indicator">
+          <span id="currentPage">1</span> sur <span>4</span>
+        </div>
+        <div class="page-flashes">
+          <span class="flash active" data-page="1"></span>
+          <span class="flash" data-page="2"></span>
+          <span class="flash" data-page="3"></span>
+          <span class="flash" data-page="4"></span>
+        </div>
+      </div>
+      <div class="footer-right">
+        <span class="update-info">Lien mis à jour : 23 mai 2025</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="server.js"></script>
+</body>
+</html>

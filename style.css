@@ -1,0 +1,385 @@
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Rubik', sans-serif;
+}
+
+/* App Container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+/* Mobile Container */
+.mobile-container {
+  width: 375px;
+  height: 812px;
+  background-color: #F7F8F9;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Content Container */
+.content-container {
+  padding: 40px 30px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  /* position: relative; */
+  overflow-y: auto;
+}
+
+/* Pages */
+.page {
+  display: none;
+  flex-direction: column;
+  height: 100%;
+}
+
+.page.active {
+  display: flex;
+}
+
+/* Welcome Page */
+.welcome-text {
+    padding-top: 500px;
+    text-align: left;
+    font: normal normal medium 28px/17px Rubik;
+    letter-spacing: 0px;
+    color: #1D2226;
+    opacity: 1;
+}
+
+.description-text {
+
+    text-align: left;
+    font: normal normal normal 18px/26px Rubik;
+    letter-spacing: 0px;
+    color: #1D2226;
+    opacity: 0.6;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: auto;
+}
+
+.create-account-btn {
+  background-color: #6C25FF;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.create-account-btn:hover {
+  background-color: #5649c0;
+}
+
+.login-btn {
+  background-color: #6C25FF4B;
+  color: black;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-btn:hover {
+  text-decoration: underline;
+}
+
+/* Sinin page */
+#page2 .form-title {
+    background-color: #F7F8F9;
+    top: 40px;
+    left: 20px;
+    width: 188px;
+    height: 69px;
+    text-align: left;
+    font: normal normal medium 28px/36px;
+    letter-spacing: 0px;
+    color: #1D2226;
+    opacity: 1;
+    font-size: 3vh;
+    margin-left: 5px;
+    border: none;
+    box-shadow: none;
+}
+
+
+/* Form Pages */
+#page3 .form-title {
+    background-color: #F7F8F9;
+    top: 40px;
+    left: 20px;
+    width: 188px;
+    height: 69px;
+    text-align: left;
+    font: normal normal medium 28px/36px;
+    letter-spacing: 0px;
+    color: #1D2226;
+    opacity: 1;
+    font-size: 3vh;
+    margin-left: 5px;
+    border: none;
+    box-shadow: none;
+}
+
+.form-subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-top: 10px;
+  margin-left: 5px;
+  text-align: left;
+    font: normal normal normal 18px/26px Rubik;
+    letter-spacing: 0px;
+    color: #1D2226;
+    opacity: 0.6;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+    position: relative;
+    display: block;
+    left: 15px;
+    top: 15px;
+    background-color: #F7F8F9;
+    color: #6C25FF;
+    text-align: left;
+    font: normal normal normal 13px/17px Rubik;
+    /* font-weight: lighter; */
+    letter-spacing: 0px;
+    opacity: 1;
+}
+
+.form-group input {
+    background-color: #F7F8F9;
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #6C25FF;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.radio-group span {
+    font-size: 12px;
+    padding: 14px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 5px;
+  cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+  margin: 0;
+}
+
+.radio-option input {
+  margin: 0;
+}
+
+.form-group input[type="radio"] {
+  accent-color: #6C25FF;
+}
+
+
+.submit-btn {
+  width: 100%;
+  background-color: #6C25FF;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 100px;
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #5649c0;
+}
+
+/* Account Settings Page */
+#page4 .form-title {
+
+    top: 0px;
+    left: 0px;
+    height: 30px;
+    background: #F7F8F9 0% 0% no-repeat padding-box;
+    box-shadow: 0px 3px 6px #00000007;
+    opacity: 1;
+    padding-bottom: 40px;
+    margin-bottom: 20px;
+    font-size: large;
+    font-weight:bold;
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.avatar-container {
+  position: relative;
+}
+
+.user-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.edit-avatar-btn {
+    width: 21px;
+    height: 23px;
+    background: transparent url('utils/Group\ 1585.png') 0% 0% no-repeat padding-box;
+    opacity: 1;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    border: 0px #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.user-info {
+  flex-grow: 1;
+}
+
+.user-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.user-email {
+  font-size: 14px;
+  color: #666;
+}
+
+.user-bio {
+    top: 204px;
+    left: 20px;
+    width: 337px;
+    height: 63px;
+    text-align: left;
+    font: normal normal normal 14px/22px Rubik;
+    letter-spacing: 0px;
+    color: #1D2226;
+    text-transform: capitalize;
+    opacity: 1;
+}
+
+/* Pagination Footer */
+.pagination-footer {
+    position: relative;
+  /* padding: 15px 20px; */
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left, .footer-center, .footer-right {
+  flex: 1;
+}
+
+.footer-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.home-btn {
+    background: transparent url('utils/home-icon.png') 0% 0% no-repeat padding-box;
+  /* background: none; */
+  border: none;
+  color: #6C25FF;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 13px 13px;
+  border-radius: 6px;
+}
+
+.home-btn:hover {
+  background-color: #f0eeff;
+}
+
+.page-indicator {
+  font-size: 14px;
+  color: #666;
+}
+
+.page-flashes {
+  display: flex;
+  gap: 8px;
+}
+
+.flash {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #ddd;
+  cursor: pointer;
+}
+
+.flash.active {
+  background-color: #6C25FF;
+}
+
+.update-info {
+  font-size: 12px;
+  color: #999;
+}
