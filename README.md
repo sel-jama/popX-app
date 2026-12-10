@@ -1,28 +1,11 @@
-# PopX
+# PopX onboarding
 
-> HTML · CSS · Vanilla JavaScript
+![Welcome, sign in, registration, and account settings illustrated side by side](assets/onboarding-flow.png)
 
-A mobile onboarding prototype that takes a visitor from a welcome screen to account settings. It runs directly in the browser.
+**Open [index.html](index.html) from a local checkout to try the prototype.** It runs in the browser with no build step.
 
-![Onboarding flow. Two entry points lead to the same account screen.](docs/project-diagram.svg)
+From **Welcome**, choose **Create Account** to try registration, or **Already Registered?** to try signing in. Both forms advance to the example **Account Settings** screen. Form submission is simulated locally.
 
-## Walk through the screens
+### Implementation notes
 
-![Illustrated PopX flow from welcome and sign-in to registration and account settings](assets/onboarding-flow.png)
-
-| Screen | What you can do |
-| --- | --- |
-| Welcome | Choose to create an account or sign in |
-| Sign in | Fill in the demo form and continue |
-| Create account | Try the registration form |
-| Account settings | View the example profile |
-
-## Try it locally
-
-Open [`index.html`](index.html) from a local copy in your browser. The forms simulate the flow in the browser and lead to the account settings screen. Authentication and account storage are outside the scope of this prototype.
-
-## How it’s built
-
-- [`index.html`](index.html) defines the four screens.
-- [`style.css`](style.css) defines the phone-sized layout and visual styling.
-- [`server.js`](server.js) is the browser script that handles navigation and form submissions.
+All four screens live in [one HTML document](index.html). [The browser script](server.js) tracks the current page and switches the active screen. [The stylesheet](style.css) defines the phone-sized layout, typography, and form controls.
