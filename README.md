@@ -4,9 +4,11 @@
 
 A mobile onboarding prototype that takes a visitor from a welcome screen to account settings. It runs directly in the browser.
 
-![Illustrated PopX flow from welcome and sign-in to registration and account settings](assets/onboarding-flow.png)
+![Onboarding flow. Two entry points lead to the same account screen.](docs/project-diagram.svg)
 
 ## Walk through the screens
+
+![Illustrated PopX flow from welcome and sign-in to registration and account settings](assets/onboarding-flow.png)
 
 | Screen | What you can do |
 | --- | --- |
